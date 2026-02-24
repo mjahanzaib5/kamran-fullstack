@@ -6,14 +6,6 @@ export default function Hero({ profile }) {
   const heroRef = useRef(null);
   const roleRef = useRef(null);
 
-  const handleDownloadResume = () => {
-    const link = document.createElement("a");
-    link.href = profile.resumeFile || "/resume-old.pdf";
-    link.download = profile.resumeDownloadName || "resume.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
 
   useEffect(() => {
     const ctx = gsap.context(() => {
